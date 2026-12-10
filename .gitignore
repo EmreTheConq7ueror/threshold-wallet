@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# never commit key material produced by the CLI
+participant-*.json
+nonces-*.json
+share-*.txt
+share-*.json
+seed.hex
+*.seed
